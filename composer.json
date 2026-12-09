@@ -2,6 +2,7 @@
     "name": "fed/plugins-sticky",
     "type": "ewma-module",
     "description": "ewma sticky plugin",
+    "version": "0.1.0",
     "authors": [
         {
             "name": "fed",
